@@ -1,0 +1,14 @@
+# Секретные ключи
+.env
+.env.*
+!.env.example
+
+# Зависимости
+node_modules/
+
+# Сборка
+dist/
+build/
+
+# Системные файлы
+.DS_Store
